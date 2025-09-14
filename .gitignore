@@ -1,0 +1,11 @@
+app/__pycache__
+app/interface/__pycache__
+app/agent/__pycache__
+app/tools/__pycache__
+app/utils/__pycache__
+app/api/__pycache__
+app/temp
+.env
+service-account.json
+tests/__pycache__
+venv/

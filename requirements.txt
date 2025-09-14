@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+diagrams
+google-generativeai
+pydantic
+google-cloud-aiplatform
+dotenv
